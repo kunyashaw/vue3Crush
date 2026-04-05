@@ -1,0 +1,24 @@
+import { ref, computed } from 'vue'
+
+/**
+ * {{camelCase name}}
+ * @description Automatically generated Composable
+ */
+export function {{camelCase name}}() {
+  // state
+  const data = ref(null)
+
+  // getters
+  const hasData = computed(() => data.value !== null)
+
+  // actions
+  function updateData(newData: any) {
+    data.value = newData
+  }
+
+  return {
+    data,
+    hasData,
+    updateData
+  }
+}
